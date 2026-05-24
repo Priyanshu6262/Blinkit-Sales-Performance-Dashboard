@@ -157,6 +157,6 @@ Interactive Reporting for Decision Making
 
 👨‍💻 Author
 
-Abhijeet Kumar
+Priyanshu Kumar
 Aspiring Data Analyst & Web Developer
-💡 Skills: Excel | SQL | Power BI | Python | HTML | CSS | JavaScript
+💡 Skills: Excel | SQL | Power BI | Python | HTML | CSS | JavaScript | React.js | Node.js | Express.js | Tailwind CSS
